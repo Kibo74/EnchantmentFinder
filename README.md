@@ -33,7 +33,20 @@ Before using EnchantmentFinder, configure Minecraft and the detection regions.
 
 **Important:** Before starting the scanning process, click inside the Minecraft window to make sure it is focused. EnchantmentFinder sends mouse and keyboard input to Minecraft, so the game must be the active window.
 
-### 2. Configure the mouse positions
+### 2. Configure the trade cycling key
+
+- EnchantmentFinder uses the Minecraft keybind for cycling villager trades when searching for enchantments.
+- By default, this key is set to C.
+- Make sure Minecraft's Cycle Trades keybind is assigned to C:
+- Open Minecraft's Options → Controls → Key Binds.
+- Find the Cycle Trades keybind.
+- Set it to C if it isn't already.
+- Using a different key: You can change the key EnchantmentFinder presses by editing roll_key in the application's config/settings.json file. Make sure the configured key matches Minecraft's Cycle Trades keybind.
+- For example, to use V instead:
+- "roll_key": "v"
+- Save the settings and restart the application if it is already running.
+
+### 3. Configure the mouse positions
 
 EnchantmentFinder uses two mouse positions, one for each enchantment-book trade.
 
@@ -42,7 +55,7 @@ Set the first and second positions so that the mouse hovers over the correspondi
 <!-- IMAGE: docs/images/mouse-positions.png -->
 ![Mouse position setup](docs/images/mouse-positions.png)
 
-### 3. Select the text detection regions
+### 4. Select the text detection regions
 
 For each trade, click the [First/Second enchantment - Text] Select button, it will automatically go to the saved mouse position
 and enter "screenshot mode", 
@@ -55,7 +68,7 @@ You can leave a bit of extra space for the longer enchantment names.
 <!-- IMAGE: docs/images/text-region.png -->
 ![Text detection region](docs/images/text-region.png)
 
-### 4. Select the pixel detection regions
+### 5. Select the pixel detection regions
 
 The pixel region is used as a quick check before OCR is performed.
 
@@ -68,7 +81,7 @@ When the expected yellow text is detected, EnchantmentFinder proceeds to capture
 
 Repeat the position, text-region, and pixel-region setup for both trades.
 
-### 5. Verify your regions
+### 6. Verify your regions
 
 Use the application's preview functionality to check that the selected regions cover the correct parts of the Minecraft interface.
 
