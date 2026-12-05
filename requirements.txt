@@ -1,0 +1,7 @@
+customtkinter
+keyboard
+mss
+numpy
+Pillow
+PyAutoGUI
+pytesseract

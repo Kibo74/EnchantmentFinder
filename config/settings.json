@@ -1,0 +1,51 @@
+{
+    "start_positions": {
+        "first": {
+            "x": 1168,
+            "y": 595
+        },
+        "second": {
+            "x": 1169,
+            "y": 634
+        }
+    },
+    "roll_key": "c",
+    "roll_delay": 0.09,
+    "movement_delay": 0.03,
+    "pixel_color": [
+        252,
+        252,
+        84
+    ],
+    "pixel_tolerance": 15,
+    "regions": {
+        "first": {
+            "text": {
+                "left": 1193,
+                "top": 628,
+                "width": 292,
+                "height": 25
+            },
+            "pixel": {
+                "left": 1244,
+                "top": 586,
+                "width": 12,
+                "height": 12
+            }
+        },
+        "second": {
+            "text": {
+                "left": 1192,
+                "top": 668,
+                "width": 329,
+                "height": 21
+            },
+            "pixel": {
+                "left": 1242,
+                "top": 625,
+                "width": 15,
+                "height": 14
+            }
+        }
+    }
+}
